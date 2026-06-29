@@ -1,0 +1,11 @@
+node_modules/
+dist/
+venv/
+**.pyc
+__pycache__/
+*.egg-info/
+.env
+backend/data.db
+.DS_Store
+Thumbs.db
+*.log
